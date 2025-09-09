@@ -1,0 +1,222 @@
+[gd_scene load_steps=22 format=3 uid="uid://c70h1g3y1ig6"]
+
+[ext_resource type="Script" uid="uid://cwx5ihd7hb80a" path="res://how_to_play.gd" id="1_30apa"]
+[ext_resource type="Texture2D" uid="uid://d1oyjcoqdgbxb" path="res://assets/tiny-quest-screenshot.jpg" id="2_xkrkv"]
+[ext_resource type="FontFile" uid="uid://cymaqghesbdow" path="res://assets/fonts/PixelOperator8.ttf" id="3_wi5qh"]
+[ext_resource type="Texture2D" uid="uid://b8v5siaiu015j" path="res://assets/mystic_woods_free_2.2/sprites/characters/player.png" id="4_xkrkv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e0xnd"]
+texture = ExtResource("2_xkrkv")
+modulate_color = Color(0.299547, 0.299547, 0.299547, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m8x0n"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_crhno"]
+bg_color = Color(0.784314, 0.784314, 0.784314, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.203922)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xqkvd"]
+bg_color = Color(0.588235, 0.588235, 0.588235, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.203922)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhu30"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.203922)
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wi5qh"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0xnd"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m8x0n"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(96, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_crhno"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(144, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqkvd"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(192, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhu30"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(240, 144, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nxcge"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wi5qh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0xnd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m8x0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_crhno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqkvd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhu30")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_esfgi"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(0, 288, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2x12"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(48, 288, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oityv"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(96, 288, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3cyrb"]
+atlas = ExtResource("4_xkrkv")
+region = Rect2(144, 288, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e3seu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_esfgi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2x12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oityv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3cyrb")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="HowToPlay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_30apa")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_e0xnd")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -308.0
+offset_top = -225.0
+offset_right = 308.0
+offset_bottom = -111.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/line_spacing = 50
+theme_override_fonts/font = ExtResource("3_wi5qh")
+theme_override_font_sizes/font_size = 32
+text = "Your quest is to get to the chest
+Move with the arrow keys
+Attack with the X key"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -88.0
+offset_top = -120.0
+offset_right = 89.0
+offset_bottom = -67.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_wi5qh")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m8x0n")
+theme_override_styles/hover = SubResource("StyleBoxFlat_crhno")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xqkvd")
+theme_override_styles/normal = SubResource("StyleBoxFlat_dhu30")
+text = "Back"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -35.0
+offset_right = 230.0
+offset_bottom = 108.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayerWalking" type="AnimatedSprite2D" parent="HBoxContainer"]
+position = Vector2(74, 38)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_nxcge")
+autoplay = "default"
+
+[node name="PlayerAttacking" type="AnimatedSprite2D" parent="HBoxContainer"]
+position = Vector2(390, 38)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_e3seu")
+autoplay = "default"
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

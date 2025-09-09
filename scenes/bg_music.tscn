@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnqd1j1o0l0hs"]
+
+[ext_resource type="AudioStream" uid="uid://bexaf34xu2hak" path="res://assets/audio/356-8-bit-chiptune-game-music-357518.mp3" id="1_f6gl3"]
+
+[node name="bg_music" type="AudioStreamPlayer"]
+stream = ExtResource("1_f6gl3")
+autoplay = true
+bus = &"Music"
